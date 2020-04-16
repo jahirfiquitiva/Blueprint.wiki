@@ -22,6 +22,7 @@
 * [Setting up the icon pack (1/2)](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-icon-pack-(Part-1))
 * [Setting up the icon pack (2/2)](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-icon-pack-(Part-2))
 * [Add support for Smart Launcher](https://github.com/jahirfiquitiva/Blueprint/wiki/Adding-support-for-Smart-Launcher)
+* [Update your app's changelog](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-app's-changelog)
 
 ## Optional Modifications
 * [Modifying dashboard assets](https://github.com/jahirfiquitiva/Blueprint/wiki/Modifying-dashboard-assets)
