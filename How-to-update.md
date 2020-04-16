@@ -1,20 +1,17 @@
 ## How to update?
 
-Updating is pretty easy. You just need to upgrade Frames library version.
+Updating is pretty easy. You just need to upgrade Blueprint library version.
 
-To do it, go to the `build.gradle` file inside `app` folder.
+To do it, go to the `buildSrc/src/main/java/Versions.kt` file.
 
 Then look for these lines:
-```gradle
-implementation('com.jahirfiquitiva:Blueprint:{latest version}@aar') {
-    transitive = true
-}
+```kotlin
+const val blueprint = "x.x.x"
 ```
 
-Replace `{latest version}` with the last version code from [![JitPack](https://jitpack.io/v/com.jahirfiquitiva/Blueprint.svg)](https://jitpack.io/#com.jahirfiquitiva/Blueprint)
+Update the version code with the latest from [![JitPack](https://jitpack.io/v/dev.jahir/Blueprint.svg)](https://jitpack.io/#dev.jahir/Blueprint)
 
 Continue reading just in case bigger changes are required ;)
-
 
 ------
 
@@ -22,6 +19,9 @@ Continue reading just in case bigger changes are required ;)
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
+
+#### v 2.0.0:
+Dashboard has been rewritten from scratch and many things have changed. It's probably easier to start from scratch. Save your assets, icons and xmls files. Many of them will work fine.
 
 #### v 1.4.9 and 1.5.0:
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/4e3c7c9a74630b0a6ec4828e72725059019fd70c) and [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/d710402720bcdff821309c0cb2e53fad5b7eef52)
