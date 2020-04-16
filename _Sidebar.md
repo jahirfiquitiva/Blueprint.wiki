@@ -15,7 +15,7 @@
 * [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-frames_setup.xml)
 * [Adding Zooper widgets](https://github.com/jahirfiquitiva/Blueprint/wiki/Adding-Zooper-widgets)
 * [Adding Kustom assets](https://github.com/jahirfiquitiva/Blueprint/wiki/Adding-Kustom-assets)
-* [Setting up Credits](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-project---credits_setup.xml)
+* [Setting up Credits](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-project-about_setup.xml)
 * [Optimize your wallpapers](https://github.com/jahirfiquitiva/Blueprint/wiki/Optimize-your-wallpapers-for-faster-load)
 * [Setting up the JSON file](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-json-file)
 * [Setting up Muzei support](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-Muzei-support)
