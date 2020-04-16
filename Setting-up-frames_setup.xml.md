@@ -1,4 +1,4 @@
-You will find this file in `app/src/main/res/values/kuper_setup.xml`.
+You will find this file in `app/src/main/res/values/frames_setup.xml`.
 
 There are quite a lot of options here, and each section has a comment explaining what you should edit. 
 
