@@ -1,6 +1,7 @@
 ## Useful Links
 * [Introduction](https://github.com/jahirfiquitiva/Blueprint/wiki)
 * [Updating Blueprint](https://github.com/jahirfiquitiva/Blueprint/wiki/How-to-update)
+* [How to create an icon pack](https://github.com/jahirfiquitiva/Blueprint/wiki/How-to-create-and-setup-and-icon-pack)
 
 ## Setup Process
 * [First steps](https://github.com/jahirfiquitiva/Blueprint/wiki/Importing-the-Project)
