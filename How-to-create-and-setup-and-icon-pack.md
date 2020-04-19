@@ -8,6 +8,8 @@ You can find useful info here:
 
 Hope it helps.
 
-Be sure to keep you xmls (`appfilter.xml`, `drawable.xml`, etc.) in these two folders:
+Additionally, be sure to keep you xmls (`appfilter.xml`, `drawable.xml`, etc.) in these two folders:
 * `app/src/main/assets/`
 * `app/src/main/res/xml/`
+
+They can be exactly the same. It's just that some launchers might read them from one folder or the other.
