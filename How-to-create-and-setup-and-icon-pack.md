@@ -1,0 +1,13 @@
+This wiki does not cover how to create an icon pack, because that's not really related to the dashboard. 
+
+You can find useful info here:
+
+* [http://forum.xda-developers.com/showthread.php?t=2291008](http://forum.xda-developers.com/showthread.php?t=2291008)
+* [http://forum.xda-developers.com/showthread.php?t=2668234](http://forum.xda-developers.com/showthread.php?t=2668234)
+* [http://forum.xda-developers.com/showthread.php?t=2399426](http://forum.xda-developers.com/showthread.php?t=2399426)
+
+Hope it helps.
+
+Be sure to keep you xmls (`appfilter.xml`, `drawable.xml`, etc.) in these two folders:
+* `app/src/main/assets/`
+* `app/src/main/res/xml/`
