@@ -14,6 +14,7 @@
 * [Setting `blueprint_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-blueprint_setup.xml)
 * [Setting `kuper_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-kuper_setup.xml)
 * [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-frames_setup.xml)
+* [Setting custom styles](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-custom-styles)
 * [Adding Zooper widgets](https://github.com/jahirfiquitiva/Blueprint/wiki/Adding-Zooper-widgets)
 * [Adding Kustom assets](https://github.com/jahirfiquitiva/Blueprint/wiki/Adding-Kustom-assets)
 * [Setting up Credits](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-project-about_setup.xml)
