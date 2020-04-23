@@ -8,7 +8,7 @@ To make setting up the dashboard a simple, painless experience, you can use the 
 </a>
 
 ## Technical Support
-Trouble setting up Blueprint? Just join the [![Telegram Group](https://img.shields.io/badge/Telegram-Chat-0088cc.svg)](https://t.me/JFsDashSupport) and make a post. We'll help you as soon as possible. Before posting, please make sure an answer to your question isn't in this Wiki.
+Trouble setting up Blueprint? Just join the Discord Server [![Join chat on Discord](https://badgen.net/badge/discord/join%20chat/7289DA?icon=discord)](https://discord.gg/78h7xgj) and make a post. We'll help you as soon as possible. Before posting, please make sure an answer to your question isn't in this Wiki.
 
 ## Support Development
 If you found Blueprint useful and would like to help us continue developing it, you can donate [here](https://www.jahirfiquitiva.com/donate/). Thanks in advance!
