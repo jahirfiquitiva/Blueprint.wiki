@@ -21,7 +21,8 @@ Whenever a new release is available **and** it requires extra changes for your s
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
 #### v 2.0.6:
-You can now change [snackbars](https://material.io/components/snackbars) colors. Be sure to set them up in [`colors.xml` file](https://github.com/jahirfiquitiva/Blueprint/blob/sample/app/src/main/res/values/colors.xml)
+- Apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/d039e97c0fb4605e842d59891a981c30518990bd)
+- You can now change [snackbars](https://material.io/components/snackbars) colors. Be sure to set them up in [`colors.xml` file](https://github.com/jahirfiquitiva/Blueprint/blob/sample/app/src/main/res/values/colors.xml)
 
 #### v 2.0.2:
 If you want to customize your app even more that you already can, you might want to apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/fb25e7094f4f6d826ff4c1cbaa033be1a3d990c5)
