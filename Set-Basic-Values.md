@@ -13,6 +13,9 @@ Every Android app has a unique identifier like _com.example.app_. This is used b
 + All segments of an ID must start with a letter.
 + In segments, only alphanumeric characters and underscores are allowed.
 
+> **Note**   
+The app ID and package name are independent, but you would usually name them the same.
+
 To set the app ID, edit the following:
 
 ```kotlin

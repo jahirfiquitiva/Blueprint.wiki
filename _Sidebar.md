@@ -4,13 +4,13 @@
 * [How to create an icon pack](https://github.com/jahirfiquitiva/Blueprint/wiki/How-to-create-and-setup-and-icon-pack)
 
 ## Setup Process
-* [First steps](https://github.com/jahirfiquitiva/Blueprint/wiki/Importing-the-Project)
+* [Get Started](https://github.com/jahirfiquitiva/Blueprint/wiki/Get-Started)
 * [Set Basic Values](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-Basic-Values)
-* [Setting `AndroidManifest.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-project%27s-AndroidManifest.xml)
-* [Change app icons](https://github.com/jahirfiquitiva/Blueprint/wiki/Changing-app-launcher-and-splash-screen-icons)
-* [Setting colors up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-colors.xml)
-* [Setting `MainActivity.kt` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-MainActivity.kt)
-* [Setting `strings.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-strings.xml)
+* [Create a Package](https://github.com/jahirfiquitiva/Blueprint/wiki/Create-a-Package)
+* [Set App Name](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-App-Name)
+* [Set App Icon](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-App-Icon)
+* [Set App Colours](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-App-Colours)
+* [Change Store & License Settings](https://github.com/jahirfiquitiva/Blueprint/wiki/Change-Store-&-License-Settings)
 * [Setting `blueprint_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-blueprint_setup.xml)
 * [Setting `kuper_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-kuper_setup.xml)
 * [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-frames_setup.xml)
@@ -27,4 +27,5 @@
 * [Update your app's changelog](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-app's-changelog)
 
 ## Optional Modifications
+* [Use Donations](https://github.com/jahirfiquitiva/Blueprint/wiki/Enable-Donations)
 * [Modifying dashboard assets](https://github.com/jahirfiquitiva/Blueprint/wiki/Modifying-dashboard-assets)
