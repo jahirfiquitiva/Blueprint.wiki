@@ -9,6 +9,7 @@
 * [Create a Package](https://github.com/jahirfiquitiva/Blueprint/wiki/Create-a-Package)
 * [Set App Name](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-App-Name)
 * [Set App Icon](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-App-Icon)
+* [Set Launch Screen Image](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-Launch-Screen-Image)
 * [Set App Colours](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-App-Colours)
 * [Change Store & License Settings](https://github.com/jahirfiquitiva/Blueprint/wiki/Change-Store-&-License-Settings)
 * [Setting `blueprint_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-blueprint_setup.xml)
