@@ -20,6 +20,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.1.1:
+Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/077d45da68c9a1459588905ba8dc9c6fa044e761)
+
 #### v 2.1.0:
 Add `<item>oneplus</item>` to [`supported_launchers.xml`](https://github.com/jahirfiquitiva/Blueprint/blob/sample/app/src/main/res/values/supported_launchers.xml)
 
