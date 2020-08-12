@@ -73,7 +73,9 @@ You can keep bools.xml and skin_colors.xml exactly as they are.
 	`<string-array name="icon_pack">`
 	This array is needed by some launchers too.
 
+<!--
 **If you think creating this file is tedious, or a bit hard, you might want to check the [tool Allan Wang created](https://github.com/jahirfiquitiva/IconShowcase-Dashboard/wiki/Tools).**
+-->
 
 That's it.
 
