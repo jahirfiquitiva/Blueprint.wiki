@@ -20,6 +20,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.1.5:
+Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/fb86996d295552fdfe083a1afee7bf346c16f226)
+
 #### v 2.1.4:
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/1ae48de54a2dd2d06ad6a9c4b0f0778a56e12a7f)
 
