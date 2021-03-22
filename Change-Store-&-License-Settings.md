@@ -37,7 +37,7 @@ This outlines the functions of the booleans:
 | `checkStores` | Disable app if third-party app store(s) installed. |
 
 # Use the License Checker
-The license checker disables your app if it’s been pirated. In _Google Play Console_, go to _Development Tools_ → _Services and APIs_. Copy the license key and replace the default string (_MIIBI . . ._) with your API key in the following:
+The license checker disables your app if it’s been pirated. In _Google Play Console_, go to _Monetisation Setup_. Copy the license key and replace the default string (_MIIBI . . ._) with your API key in the following:
 
 ```kotlin
 override fun getLicKey():String? = "MIIBIjANBgkqhkiGgKglYGYGihLuihUuhhuBlouBkuiuBIyvYV"
