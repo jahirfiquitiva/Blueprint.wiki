@@ -3,16 +3,16 @@ Welcome to the Blueprint Wiki! On the right, you will find a sidebar with links 
 ## Dashboard Setup Website
 To make setting up the dashboard a simple, painless experience, you can use the dashboard setup website by clicking [here](http://www.jahirfiquitiva.com/dashsetup/). The tool will generate most setup files for you, saving you time and effort.
 
-<a target="_blank" href="http://www.jahirfiquitiva.com/dashsetup/">
-<img src="http://jahirfiquitiva.com/share/visit_website.svg?maxAge=432000" width="200"/>
+<a target="_blank" href="https://jahir.dev/dashsetup/">
+<img src="https://jahir.dev/share/visit_website.svg?maxAge=432000" width="200"/>
 </a>
 
 ## Technical Support
 Trouble setting up Blueprint? Just join the Discord Server [![Join chat on Discord](https://badgen.net/badge/discord/join%20chat/7289DA?icon=discord)](https://discord.gg/78h7xgj) and make a post. We'll help you as soon as possible. Before posting, please make sure an answer to your question isn't in this Wiki.
 
 ## Support Development
-If you found Blueprint useful and would like to help us continue developing it, you can donate [here](https://www.jahirfiquitiva.com/donate/). Thanks in advance!
+If you found Blueprint useful and would like to help us continue developing it, you can donate [here](https://jahir.dev/donate/). Thanks in advance!
 
-<a target="_blank" href="http://www.jahirfiquitiva.com/donate/">
-<img src="http://jahirfiquitiva.com/share/support_my_work.svg?maxAge=432000" width="200"/>
+<a target="_blank" href="https://jahir.dev/donate/">
+<img src="https://jahir.dev/share/support_my_work.svg?maxAge=432000" width="200"/>
 </a>
