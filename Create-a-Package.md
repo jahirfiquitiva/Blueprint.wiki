@@ -18,3 +18,6 @@ package="dev.jahir.blueprint.app">
 ```
 
 Edit this so it matches your package name.
+
+> **Note**  
+> In case of issues, select _File_ → _Invalidate Caches_, check _Clear file system cache and local history_, and click _Invalidate and Restart_.
