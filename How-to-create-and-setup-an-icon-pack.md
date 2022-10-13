@@ -13,3 +13,5 @@ Additionally, be sure to keep you xmls (`appfilter.xml`, `drawable.xml`, etc.) i
 * `app/src/main/res/xml/`
 
 They can be exactly the same. It's just that some launchers might read them from one folder or the other.
+
+And if you want to also support Smart Launcher, follow the [guide in this link](https://github.com/jahirfiquitiva/Blueprint/wiki/Adding-support-for-Smart-Launcher)
