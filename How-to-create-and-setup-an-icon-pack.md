@@ -8,7 +8,7 @@ You can find useful info here:
 
 Hope it helps.
 
-Additionally, be sure to keep you xmls (`appfilter.xml`, `drawable.xml`, etc.) in these two folders:
+Additionally, be sure to keep your xmls (`appfilter.xml`, `drawable.xml`, etc.) in these two folders:
 * `app/src/main/assets/`
 * `app/src/main/res/xml/`
 
