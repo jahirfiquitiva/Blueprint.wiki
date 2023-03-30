@@ -1,3 +1,5 @@
+The wallpapers section uses a JSON file stored somewhere in the internet to load wallpapers. Here's the info you need to know to write or setup the JSON file. 
+
 ## JSON format
 
 ```json
