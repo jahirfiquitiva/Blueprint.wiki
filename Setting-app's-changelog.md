@@ -1,4 +1,4 @@
-The changelog file can be found here: `res/values/changelog.xml`
+The changelog file can be found here: `res/xml/changelog.xml`
 
 Here's an example for you to understand how the new changelog structure works:
 ```xml
