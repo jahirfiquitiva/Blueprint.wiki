@@ -20,7 +20,7 @@
 * [Adding Kustom assets](https://github.com/jahirfiquitiva/Blueprint/wiki/Adding-Kustom-assets)
 * [Setting up Credits](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-project-about_setup.xml)
 * [Optimize your wallpapers](https://github.com/jahirfiquitiva/Blueprint/wiki/Optimize-your-wallpapers-for-faster-load)
-* [Setting up the JSON file](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-json-file)
+* [Setting up the wallpapers JSON file](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-wallpapers-json-file)
 * [Enabling notifications](https://github.com/jahirfiquitiva/Blueprint/wiki/Enabling-notifications)
 * [Setting up the icon pack (1/2)](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-icon-pack-(Part-1))
 * [Setting up the icon pack (2/2)](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-icon-pack-(Part-2))
