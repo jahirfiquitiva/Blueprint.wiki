@@ -13,7 +13,7 @@ Then look for these lines:
 const val blueprint = "x.x.x"
 ```
 
-Update the version code with the latest from [![JitPack](https://jitpack.io/v/dev.jahir/Blueprint.svg)](https://jitpack.io/#dev.jahir/Blueprint)
+Update the version code with the latest, which currently is:  ![](https://img.shields.io/github/v/release/jahirfiquitiva/Blueprint?label=%20)  (ignore the `v` character)
 
 #### Next
 
