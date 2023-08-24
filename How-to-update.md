@@ -1,6 +1,10 @@
 ## How to update?
 
-Updating is pretty easy. You just need to upgrade Blueprint library version.
+Updating is usually easy, but some times, it requires a few extra steps. 
+
+#### First
+
+Upgrade the Blueprint library version.
 
 To do it, go to the `buildSrc/src/main/java/Versions.kt` file.
 
@@ -11,25 +15,48 @@ const val blueprint = "x.x.x"
 
 Update the version code with the latest from [![JitPack](https://jitpack.io/v/dev.jahir/Blueprint.svg)](https://jitpack.io/#dev.jahir/Blueprint)
 
-Continue reading just in case bigger changes are required ;)
+#### Next
+
+The following steps are to apply some more specific or complex changes that are required every now and then to keep the apps completely up to date.
+
+This might be a bit overwhelming at first, but once you get used to it, it will become easier.
+
+The first thing you need to do, is check what version of Blueprint are you currently using and which one is the latest.
+
+Let's say you are currently at version `2.3.0` and the latest is `2.3.7`.
+
+You **must** go version by version like: `2.3.1`, then `2.3.2`, then `2.3.3`, and so forth, until you get to `2.3.7`.
+
+If you don't see a version listed below, for example `2.3.1`, then it means no additional changes are required for that specific version, and you can move on with the next one, which would be `2.3.2`. 
+
+Check below for the [additional required changes](https://github.com/jahirfiquitiva/Blueprint/wiki/How-to-update#additional-required-changes). They usually have a link to a commit or a comparison, that looks like the following:
+
+<img src="https://github.com/jahirfiquitiva/Blueprint/assets/10360816/f4045830-7545-4089-9dd8-056cdb07275c" width="720" />
+<br/><br/>
+
+Some things to note:
+- Red means code that was removed.
+- Green means code that was added.
+- Always, the whole line will be highlighted, but it doesn't mean the whole line was removed/added. And you might find small parts of the code in a line being highlighted with a darker color.
+
+
+If you still need help, you can always join the [discord server](https://discordapp.com/invite/78h7xgj) and ask any questions you have or ask for help.
+
 
 ------
 
-### Release Notes:
+### Additional required changes:
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
 #### v2.3.7
-
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/0560a1e271bd756959c91d21aba4abb3cf5a0c85)
 
 #### v2.3.6
-
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/9ba24c3ce34aa060e47e0f46c9c1c7256b084374)
 
 #### v2.3.5
-
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/5bda8e26c1eb094ae2430ccc36cdebbad303800a)
 
 #### v2.3.4
