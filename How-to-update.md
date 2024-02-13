@@ -68,6 +68,10 @@ Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/B
 #### v2.3.4
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/aaa611ccc8a0f7513f43631121dd204d8b91fbf6)
 
+And make sure to update the Gradle configuration in Android Studio like this:
+
+<img width="512" src="https://user-images.githubusercontent.com/10360816/219970595-19f72a5d-8b5f-4c98-b7f6-502be994ca18.png" />
+
 #### v2.3.0
 Apply the changes from [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/496c48fc1d59b468a8bcf4c181ec6801203b0227).
 
