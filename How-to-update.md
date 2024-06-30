@@ -48,6 +48,10 @@ If you still need help, you can always join the [discord server](https://discord
 ### Additional required changes:
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
+#### v2.4.2
+
+Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/48cf7f31b1b38faa4fb15d495d7f1ccc93407b49)
+
 #### v2.4.1
 
 Check and apply the changes in [this commit](https://github.com/jahirfiquitiva/Blueprint/commit/9f4d66760b4c086f7bf7addb4edaf857236db648)
