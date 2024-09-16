@@ -6,8 +6,10 @@ Launchers require a set of XMLs for the icon pack to work properly. I will just 
 These files are in `app/src/main/assets/` folder:
 - app_func_theme.xml
 - appfilter.xml
+- appmap.xml
 - desk.xml
 - drawable.xml (used by launchers)
+- theme_resources.xml
 - themecfg.xml
 - themefont.ttf (Notice this is a font file).
 - themeinfo.xml
