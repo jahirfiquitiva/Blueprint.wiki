@@ -1,13 +1,5 @@
-Wiki written by Patryk Goworowski, Lumiq Creative, and Jackson Hayes. Special thanks to Sanchith Hegde. Copyright © 
-2018 Jahir Fiquitiva.
+This wiki is generated from [jahirfiquitiva/dashboards-wikis](https://github.com/jahirfiquitiva/dashboards-wikis). Please don't edit it here, because changes made on this page get overwritten. To fix or improve something, open an issue or a pull request in that repo instead.
 
-Licensed under the CreativeCommons Attribution-ShareAlike 
-4.0 International License. You may not use this file except in compliance 
-with the License. You may obtain a copy of the License at http://creativecommons.org/licenses/by-sa/4.0/legalcode.
+Wiki by Jahir Fiquitiva, with contributions from Patryk Goworowski, Lumiq Creative and Jackson Hayes. Special thanks to Sanchith Hegde.
 
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-	
+Licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/legalcode).

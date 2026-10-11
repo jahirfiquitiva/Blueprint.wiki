@@ -1,32 +1,49 @@
-## Useful Links
-* [Introduction](https://github.com/jahirfiquitiva/Blueprint/wiki)
-* [Updating Blueprint](https://github.com/jahirfiquitiva/Blueprint/wiki/How-to-update)
-* [How to create an icon pack](https://github.com/jahirfiquitiva/Blueprint/wiki/How-to-create-and-setup-an-icon-pack)
+### [Home](Home)
 
-## Setup Process
-* [Get Started](https://github.com/jahirfiquitiva/Blueprint/wiki/Get-Started)
-* [Set Basic Values](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-Basic-Values)
-* [Create a Package](https://github.com/jahirfiquitiva/Blueprint/wiki/Create-a-Package)
-* [Set App Name](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-App-Name)
-* [Set App Icon](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-App-Icon)
-* [Set Launch Screen Image](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-Launch-Screen-Image)
-* [Set App Colours](https://github.com/jahirfiquitiva/Blueprint/wiki/Set-App-Colours)
-* [Change Store & License Settings](https://github.com/jahirfiquitiva/Blueprint/wiki/Change-Store-&-License-Settings)
-* [Setting `blueprint_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-blueprint_setup.xml)
-* [Setting `kuper_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-kuper_setup.xml)
-* [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-frames_setup.xml)
-* [Setting custom styles](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-custom-styles)
-* [Adding Zooper widgets](https://github.com/jahirfiquitiva/Blueprint/wiki/Adding-Zooper-widgets)
-* [Adding Kustom assets](https://github.com/jahirfiquitiva/Blueprint/wiki/Adding-Kustom-assets)
-* [Setting up Credits](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-project-about_setup.xml)
-* [Optimize your wallpapers](https://github.com/jahirfiquitiva/Blueprint/wiki/Optimize-your-wallpapers-for-faster-load)
-* [Setting up the wallpapers JSON file](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-your-wallpapers-json-file)
-* [Enabling notifications](https://github.com/jahirfiquitiva/Blueprint/wiki/Enabling-notifications)
-* [Setting up the icon pack (1/2)](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-icon-pack-(Part-1))
-* [Setting up the icon pack (2/2)](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-up-icon-pack-(Part-2))
-* [Add support for Smart Launcher](https://github.com/jahirfiquitiva/Blueprint/wiki/Adding-support-for-Smart-Launcher)
-* [Update your app's changelog](https://github.com/jahirfiquitiva/Blueprint/wiki/Setting-app's-changelog)
+### Start here
+1. [Get Started](Get-Started)
+2. [Edit XML Files](Edit-XML-Files)
+3. [Set Package Name](Set-Package-Name)
 
-## Optional Modifications
-* [Use Donations](https://github.com/jahirfiquitiva/Blueprint/wiki/Enable-Donations)
-* [Modifying dashboard assets](https://github.com/jahirfiquitiva/Blueprint/wiki/Modifying-dashboard-assets)
+### Basic setup
+1. [Set App Version](Set-App-Version)
+2. [Set App Name](Set-App-Name)
+3. [Set App Icon](Set-App-Icon)
+4. [Set Launch Screen Image](Set-Launch-Screen-Image)
+5. [Set App Colors](Set-App-Colors)
+6. [Change General Settings](Change-General-Settings)
+7. [Change Security Settings](Change-Security-Settings)
+8. [Add Credits](Add-Credits)
+
+### Icon pack
+- [Add Icons](Add-Icons)
+- [Change Blueprint Settings](Change-Blueprint-Settings)
+- [Set Up Icon Requests](Set-Up-Icon-Requests)
+- [Customize Home](Customize-Home)
+- [Choose Navigation Style](Choose-Navigation-Style)
+- [Supported Launchers](Supported-Launchers)
+
+### Wallpapers
+- [Add Wallpapers](Add-Wallpapers)
+- [Change Wallpaper Settings](Change-Wallpaper-Settings)
+
+### Kustom
+- [Add Kustom Assets](Add-Kustom-Assets)
+- [Change Kustom Settings](Change-Kustom-Settings)
+
+### Optional
+- [Enable Notifications](Enable-Notifications)
+- [Use Donations](Use-Donations)
+- [Customize Styles](Customize-Styles)
+- [Modify Dashboard Assets](Modify-Dashboard-Assets)
+
+### Maintenance
+- [Set Changelog](Set-Changelog)
+- [Update Blueprint](Update-Blueprint)
+
+### Legacy
+- [Add Zooper Widgets](Add-Zooper-Widgets)
+
+### Help
+- [Discord server](https://discord.gg/78h7xgj)
+- [DashBud](https://dashbud.dev/)

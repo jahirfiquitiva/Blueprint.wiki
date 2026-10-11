@@ -1,34 +1,42 @@
-# Set Adaptive Icon
-Adaptive Icons comprise two layers. 
+Your app needs two kinds of icons:
 
-> **New to Adaptive Icons?**  
-[See the specs](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) to get started.
+- An **adaptive icon**, used by Android 8.0 and newer. It has two layers, a foreground and a background, so each launcher can give it its own shape.
+- **Legacy icons**, plain images used by older Android versions.
 
-### Set Foreground
-Navigate to [_/app/src/main/res/drawable-v24_](https://github.com/jahirfiquitiva/Blueprint/blob/sample/app/src/main/res/drawable-v24).
+## The easy way: Image Asset
 
-+ If you’re using a vector drawable, overwrite _ic\_launcher\_foreground.xml_.
-+ If you’re using an image, replace _ic\_launcher\_foreground.xml_ with _ic\_launcher\_foreground.png_.
+Android Studio can generate every icon size from one image:
 
-### Set Background
-Navigate to [_/app/src/main/res/drawable_](https://github.com/jahirfiquitiva/Blueprint/blob/sample/app/src/main/res/drawable).
+1. In the Project panel, right-click `app/src/main/res` and select **New → Image Asset**.
+2. Keep **Launcher Icons (Adaptive and Legacy)** selected and **ic_launcher** as the name.
+3. Pick your foreground and background images, check the preview, and click **Next**, then **Finish**.
 
-+ If you’re using a vector drawable, overwrite _ic\_launcher\_background.xml_.
-+ If you’re using an image, replace _ic\_launcher\_background.xml_ with _ic\_launcher\_background.png_.
+Android Studio warns you that some files will be overwritten. That's expected: they're the sample's icons.
 
+> **New to adaptive icons?**
+> The [adaptive icons guide](https://developer.android.com/develop/ui/views/launch/icon_design_adaptive) explains the sizes and safe zones.
 
-# Set Legacy Icon
-In _/app/src/main/res_, find five directories with the _mipmap-_ prefix. In each directory overwrite _ic\_launcher.png_ (standard app icon) and _ic\_launcher\_round.png_ (round app icon).
+## The manual way
 
-> **Note**  
-The standard icon may be round.
+If you prefer to create the files yourself, replace these.
 
-Each directory houses icons of different dimensions:
+### Adaptive icon
 
-| Directory Name | Icon Size |
-|---|---|
-| _mipmap-mdpi_ | 48 × 48 px |
-| _mipmap-hdpi_ | 72 × 72 px |
-| _mipmap-xhdpi_ | 96 × 96 px |
-| _mipmap-xxhdpi_ | 144 × 144 px |
-| _mipmap-xxxhdpi_ | 192 × 192 px |
+| Layer | Folder | File |
+| --- | --- | --- |
+| Foreground | `app/src/main/res/drawable-v24` | `ic_launcher_foreground.xml` |
+| Background | `app/src/main/res/drawable` | `ic_launcher_background.xml` |
+
+You can use a vector drawable (overwrite the `.xml` file) or an image (delete the `.xml` file and add a `.png` with the same name).
+
+### Legacy icons
+
+In `app/src/main/res` there are five folders that start with `mipmap-`. In each one, replace `ic_launcher.png` (the regular icon) and `ic_launcher_round.png` (the round icon) with your own, using these sizes:
+
+| Folder | Icon size |
+| --- | --- |
+| `mipmap-mdpi` | 48 × 48 px |
+| `mipmap-hdpi` | 72 × 72 px |
+| `mipmap-xhdpi` | 96 × 96 px |
+| `mipmap-xxhdpi` | 144 × 144 px |
+| `mipmap-xxxhdpi` | 192 × 192 px |
