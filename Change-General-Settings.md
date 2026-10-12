@@ -17,7 +17,7 @@ General settings live in `app/src/main/res/values/dashboard_setup.xml`. The defa
 
 Users can change most of these later in the app's settings. These values only decide how the app starts.
 
-> **Tip**
+> [!TIP]
 > Google Play asks for a privacy policy for many apps. If you don't have one yet, a [privacy policy generator](https://app-privacy-policy-generator.firebaseapp.com/) can help you get started.
 
 ## Toolbar logo
